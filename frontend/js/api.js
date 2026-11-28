@@ -1,6 +1,6 @@
 // Central place to configure the backend URL.
 // Change this if your API runs somewhere other than localhost:5000.
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://lost-found-backend-yt3t.onrender.com/api";
 // Origin of the backend (used for uploaded images) — derived so there is only one place to edit
 const API_ORIGIN = API_BASE.replace(/\/api\/?$/, "");
 
